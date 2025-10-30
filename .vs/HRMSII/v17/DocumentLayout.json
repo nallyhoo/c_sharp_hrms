@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\HRMSII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|d:\\c#\\hrmsii\\hrmsii\\attendancemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\attendancemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\login_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\login_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\login_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\login_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\attendancemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\attendancemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\payrollmgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\payrollmgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|D:\\c#\\HRMSII\\hrmsii\\payrollmgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D36B5-3411-4C70-A96B-CB3A27B37890}|HRMSII\\HRMSII.csproj|solutionrelative:hrmsii\\payrollmgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "login_form.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\login_form.cs",
+              "RelativeDocumentMoniker": "HRMSII\\login_form.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\login_form.cs",
+              "RelativeToolTip": "HRMSII\\login_form.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAIwLIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T12:07:42.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login_form.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\login_form.cs",
+              "RelativeDocumentMoniker": "HRMSII\\login_form.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\login_form.cs [Design]",
+              "RelativeToolTip": "HRMSII\\login_form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T12:07:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Employee.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Employee.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Employee.cs",
+              "RelativeToolTip": "HRMSII\\Employee.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswIgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T18:54:10.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Employee.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Employee.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Employee.cs [Design]",
+              "RelativeToolTip": "HRMSII\\Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T11:13:16.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Dashboard.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Dashboard.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Dashboard.cs [Design]",
+              "RelativeToolTip": "HRMSII\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T09:30:48.709Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AttendanceMgt.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\AttendanceMgt.cs",
+              "RelativeDocumentMoniker": "HRMSII\\AttendanceMgt.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\AttendanceMgt.cs [Design]",
+              "RelativeToolTip": "HRMSII\\AttendanceMgt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T16:48:23.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Performance.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Performance.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Performance.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Performance.cs",
+              "RelativeToolTip": "HRMSII\\Performance.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAnwEwBAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T14:56:39.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Program.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Program.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Program.cs",
+              "RelativeToolTip": "HRMSII\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T17:19:34.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Performance.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Performance.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Performance.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Performance.cs [Design]",
+              "RelativeToolTip": "HRMSII\\Performance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T14:57:42.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AttendanceMgt.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\AttendanceMgt.cs",
+              "RelativeDocumentMoniker": "HRMSII\\AttendanceMgt.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\AttendanceMgt.cs",
+              "RelativeToolTip": "HRMSII\\AttendanceMgt.cs",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAWwFMBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T08:29:04.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\Dashboard.cs",
+              "RelativeDocumentMoniker": "HRMSII\\Dashboard.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\Dashboard.cs",
+              "RelativeToolTip": "HRMSII\\Dashboard.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAWwHwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T09:30:52.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\User.cs",
+              "RelativeDocumentMoniker": "HRMSII\\User.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\User.cs [Design]",
+              "RelativeToolTip": "HRMSII\\User.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T10:02:47.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\User.cs",
+              "RelativeDocumentMoniker": "HRMSII\\User.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\User.cs",
+              "RelativeToolTip": "HRMSII\\User.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAmwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T10:08:50.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PayrollMgt.cs",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\PayrollMgt.cs",
+              "RelativeDocumentMoniker": "HRMSII\\PayrollMgt.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\PayrollMgt.cs",
+              "RelativeToolTip": "HRMSII\\PayrollMgt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T09:36:47.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PayrollMgt.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\HRMSII\\HRMSII\\PayrollMgt.cs",
+              "RelativeDocumentMoniker": "HRMSII\\PayrollMgt.cs",
+              "ToolTip": "D:\\c#\\HRMSII\\HRMSII\\PayrollMgt.cs [Design]",
+              "RelativeToolTip": "HRMSII\\PayrollMgt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T09:36:45.214Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
